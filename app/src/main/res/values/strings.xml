@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CountZen</string>
+    <string name="widget_label">CountZen Counter</string>
+    <string name="widget_description">Track counts from your home screen.</string>
+</resources>
